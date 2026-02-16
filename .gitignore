@@ -1,0 +1,16 @@
+# MetaTrader compiled & logs
+*.ex5
+*.log
+_mql_compile.log
+mql_out.txt
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# If you accidentally have Terminal/Cache folders inside project
+**/Terminal/**
+**/tester/**
